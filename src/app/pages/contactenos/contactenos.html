@@ -1,0 +1,105 @@
+<section class="page-banner contactenos-banner">
+  <div class="banner-content container">
+    <h1>Contactenos</h1>
+    <p class="breadcrumb"><a routerLink="/">Inicio</a><span>/</span>Contactenos</p>
+  </div>
+</section>
+
+<section class="section-asesoria">
+  <div class="container">
+    <div class="asesoria-grid">
+      <div class="asesoria-card">
+        <div class="asesoria-icon"><i class="fas fa-headset"></i></div>
+        <h4>Asesoria Personalizada</h4>
+        <p>Nuestros expertos estan disponibles para brindarte la mejor orientacion en comercio exterior y logistica.</p>
+      </div>
+      <div class="asesoria-card">
+        <div class="asesoria-icon"><i class="fas fa-clock"></i></div>
+        <h4>Respuesta Rapida</h4>
+        <p>Nos comprometemos a responder tu consulta en un plazo maximo de 24 horas habiles.</p>
+      </div>
+      <div class="asesoria-card">
+        <div class="asesoria-icon"><i class="fas fa-shield-alt"></i></div>
+        <h4>Informacion Segura</h4>
+        <p>Tu informacion es tratada con total confidencialidad y bajo estrictos estandares de seguridad.</p>
+      </div>
+      <div class="asesoria-card">
+        <div class="asesoria-icon"><i class="fas fa-globe-americas"></i></div>
+        <h4>Cobertura Nacional</h4>
+        <p>Atendemos clientes en todo el territorio colombiano con operaciones en los principales puertos y ciudades.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad section-contacto-main">
+  <div class="container">
+    <div class="contacto-layout">
+      <div class="info-col">
+        <h2>Como podemos ayudarte?</h2>
+        <p>Comunicate con nosotros a traves de cualquiera de estos medios y con gusto te atenderemos.</p>
+        <div class="info-cards">
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div><h5>Direccion</h5><p>Bogota D.C., Colombia<br>Sede Principal</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+            <div><h5>Telefono</h5><p>+57 (601) 000-0000<br>Lun - Vie: 8am - 6pm</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <div><h5>Correo Electronico</h5><p>info&#64;proloc.com.co<br>Respuesta en 24 horas</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fab fa-whatsapp"></i></div>
+            <div><h5>WhatsApp</h5><p>+57 300 000 0000<br>Atencion inmediata</p></div>
+          </div>
+        </div>
+        <div class="social-row">
+          <span>Siguenos:</span>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="form-col">
+        <div class="form-card">
+          <h3>Envianos un mensaje</h3>
+          <p class="form-subtitle">Completa el formulario y te contactaremos a la brevedad.</p>
+          @if (sent()) {
+            <div class="success-msg">
+              <i class="fas fa-check-circle"></i>
+              <div><strong>Mensaje enviado con exito!</strong><p>Nos pondremos en contacto contigo pronto.</p></div>
+            </div>
+          } @else {
+            <form (ngSubmit)="onSubmit()" #cf="ngForm">
+              <div class="form-row-2">
+                <div class="form-group"><label>Nombre completo *</label><input type="text" [(ngModel)]="form.nombre" name="nombre" placeholder="Tu nombre completo" required /></div>
+                <div class="form-group"><label>Empresa</label><input type="text" [(ngModel)]="form.empresa" name="empresa" placeholder="Nombre de tu empresa" /></div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group"><label>Correo electronico *</label><input type="email" [(ngModel)]="form.email" name="email" placeholder="tu@correo.com" required /></div>
+                <div class="form-group"><label>Telefono</label><input type="tel" [(ngModel)]="form.telefono" name="telefono" placeholder="+57 300 000 0000" /></div>
+              </div>
+              <div class="form-group">
+                <label>Servicio de interes</label>
+                <select [(ngModel)]="form.servicio" name="servicio">
+                  <option value="">Selecciona un servicio</option>
+                  <option>Logistica Nacional</option>
+                  <option>Logistica Internacional</option>
+                  <option>Gestion Aduanera</option>
+                  <option>Asesoria Comercio Exterior</option>
+                  <option>Transporte de Carga</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="form-group"><label>Mensaje *</label><textarea [(ngModel)]="form.mensaje" name="mensaje" rows="5" placeholder="Cuentanos en que podemos ayudarte..." required></textarea></div>
+              <button type="submit" class="btn-enviar" [disabled]="!cf.form.valid"><i class="fas fa-paper-plane"></i> Enviar mensaje</button>
+            </form>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

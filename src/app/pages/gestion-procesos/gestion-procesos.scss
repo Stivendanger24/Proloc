@@ -1,0 +1,38 @@
+.gestion-banner { background-image:url('/assets/images/imagen2.png'); background-size:cover; background-position:center; }
+.gestion-tag { display:inline-block; background:rgba(30,37,115,.08); color:var(--primary); font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; padding:5px 14px; border-radius:20px; margin-bottom:16px; }
+.gestion-intro { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+@media (max-width:768px) { .gestion-intro { grid-template-columns:1fr; gap:36px; } }
+.gestion-intro-text h2 { margin-bottom:20px; }
+.gestion-intro-text p  { margin-bottom:16px; }
+.gestion-intro-image { border-radius:16px; overflow:hidden; box-shadow:0 16px 48px rgba(30,37,115,.15); }
+.gestion-intro-image img { width:100%; height:400px; object-fit:cover; transition:transform .5s; }
+.gestion-intro-image img:hover { transform:scale(1.04); }
+.section-servicios-gestion { background:var(--bg-light); }
+.servicios-gestion-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+@media (max-width:1024px) { .servicios-gestion-grid { grid-template-columns:repeat(2,1fr); } }
+@media (max-width:560px)  { .servicios-gestion-grid { grid-template-columns:1fr; } }
+.servicio-gestion-card { background:var(--white); border-radius:14px; padding:28px 24px; box-shadow:var(--shadow); border-top:4px solid var(--primary); transition:transform .3s,box-shadow .3s,border-top-color .3s; }
+.servicio-gestion-card:hover { transform:translateY(-6px); box-shadow:var(--shadow-hover); border-top-color:var(--accent-orange); }
+.sg-icon { width:52px; height:52px; background:linear-gradient(135deg,var(--primary),var(--primary-light)); border-radius:12px; display:flex; align-items:center; justify-content:center; margin-bottom:16px; }
+.sg-icon i { font-size:1.3rem; color:var(--white); }
+.servicio-gestion-card h4 { color:var(--primary); margin-bottom:10px; font-size:1rem; }
+.servicio-gestion-card > p { font-size:.88rem; line-height:1.7; margin-bottom:16px; }
+.servicio-gestion-card ul { display:flex; flex-direction:column; gap:7px; padding-left:0; list-style:none; }
+.servicio-gestion-card ul li { display:flex; align-items:center; gap:8px; font-size:.83rem; color:var(--text-mid); }
+.servicio-gestion-card ul li::before { content:'•'; color:var(--accent-orange); font-size:1.1rem; flex-shrink:0; }
+.section-proceso { background:var(--white); }
+.proceso-steps { display:flex; align-items:flex-start; gap:16px; flex-wrap:wrap; justify-content:center; }
+.step { flex:1; min-width:180px; max-width:220px; text-align:center; }
+.step-number { width:64px; height:64px; background:linear-gradient(135deg,var(--primary),var(--primary-light)); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Montserrat',sans-serif; font-size:1.3rem; font-weight:800; color:var(--white); margin:0 auto 20px; box-shadow:0 6px 20px rgba(30,37,115,.25); }
+.step-content h4 { color:var(--primary); margin-bottom:8px; font-size:.95rem; }
+.step-content p { font-size:.85rem; line-height:1.6; }
+.step-connector { display:flex; align-items:center; padding-top:20px; color:var(--accent-orange); font-size:1.2rem; flex-shrink:0; }
+@media (max-width:768px) { .step-connector { display:none; } }
+.section-gestion-cta { background:linear-gradient(135deg,var(--primary-dark) 0%,var(--primary) 100%); padding:56px 0; }
+.gestion-cta-content { display:flex; align-items:center; gap:32px; flex-wrap:wrap; }
+.gestion-cta-content > i { font-size:3rem; color:var(--accent-yellow); flex-shrink:0; }
+.gestion-cta-content > div { flex:1; min-width:200px; }
+.gestion-cta-content h2 { color:var(--white); margin-bottom:8px; font-size:1.5rem; }
+.gestion-cta-content > div p { color:rgba(255,255,255,.75); margin:0; }
+.gestion-cta-content .btn-accent { display:inline-flex; align-items:center; gap:8px; padding:14px 32px; white-space:nowrap; flex-shrink:0; }
+@media (max-width:768px) { .gestion-cta-content { text-align:center; flex-direction:column; } .gestion-cta-content .btn-accent { width:100%; justify-content:center; } }

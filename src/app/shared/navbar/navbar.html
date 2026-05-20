@@ -1,0 +1,20 @@
+<header class="navbar">
+  <div class="nav-container">
+    <a routerLink="/" class="nav-logo" (click)="closeMenu()">
+      <img src="assets/images/logo.png" alt="Proloc - Procesos Logisticos de Colombia SAS" />
+    </a>
+    <button class="hamburger" (click)="toggleMenu()" [class.open]="menuOpen()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" [class.open]="menuOpen()">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}" (click)="closeMenu()">Inicio</a>
+      <a routerLink="/nosotros" routerLinkActive="active" (click)="closeMenu()">Nosotros</a>
+      <a routerLink="/transporte" routerLinkActive="active" (click)="closeMenu()">Transporte</a>
+      <a routerLink="/gestion-procesos" routerLinkActive="active" (click)="closeMenu()">Gestión de Procesos</a>
+      <a routerLink="/contactenos" routerLinkActive="active" (click)="closeMenu()">Contáctenos</a>
+      <button class="btn-acceder" (click)="openLogin.emit(); closeMenu()">
+        <i class="fas fa-user-circle"></i> Acceder
+      </button>
+    </nav>
+  </div>
+</header>

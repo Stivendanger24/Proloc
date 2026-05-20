@@ -1,0 +1,8 @@
+<app-navbar (openLogin)="openLogin()"></app-navbar>
+<main>
+  <router-outlet></router-outlet>
+</main>
+<app-footer></app-footer>
+@if (showLogin()) {
+  <app-login-modal (close)="closeLogin()"></app-login-modal>
+}
