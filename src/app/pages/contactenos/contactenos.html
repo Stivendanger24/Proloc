@@ -75,16 +75,16 @@
           } @else {
             <form (ngSubmit)="onSubmit()" #cf="ngForm">
               <div class="form-row-2">
-                <div class="form-group"><label>Nombre completo *</label><input type="text" [(ngModel)]="form.nombre" name="nombre" placeholder="Tu nombre completo" required /></div>
-                <div class="form-group"><label>Empresa</label><input type="text" [(ngModel)]="form.empresa" name="empresa" placeholder="Nombre de tu empresa" /></div>
+                <div class="form-group"><label>Nombre completo *</label><input type="text" [(ngModel)]="contactForm.nombre" name="nombre" placeholder="Tu nombre completo" required /></div>
+                <div class="form-group"><label>Empresa</label><input type="text" [(ngModel)]="contactForm.empresa" name="empresa" placeholder="Nombre de tu empresa" /></div>
               </div>
               <div class="form-row-2">
-                <div class="form-group"><label>Correo electronico *</label><input type="email" [(ngModel)]="form.email" name="email" placeholder="tu@correo.com" required /></div>
-                <div class="form-group"><label>Telefono</label><input type="tel" [(ngModel)]="form.telefono" name="telefono" placeholder="+57 300 000 0000" /></div>
+                <div class="form-group"><label>Correo electronico *</label><input type="email" [(ngModel)]="contactForm.email" name="email" placeholder="tu@correo.com" required /></div>
+                <div class="form-group"><label>Telefono</label><input type="tel" [(ngModel)]="contactForm.telefono" name="telefono" placeholder="+57 300 000 0000" /></div>
               </div>
               <div class="form-group">
                 <label>Servicio de interes</label>
-                <select [(ngModel)]="form.servicio" name="servicio">
+                <select [(ngModel)]="contactForm.servicio" name="servicio">
                   <option value="">Selecciona un servicio</option>
                   <option>Logistica Nacional</option>
                   <option>Logistica Internacional</option>
@@ -94,7 +94,7 @@
                   <option>Otro</option>
                 </select>
               </div>
-              <div class="form-group"><label>Mensaje *</label><textarea [(ngModel)]="form.mensaje" name="mensaje" rows="5" placeholder="Cuentanos en que podemos ayudarte..." required></textarea></div>
+              <div class="form-group"><label>Mensaje *</label><textarea [(ngModel)]="contactForm.mensaje" name="mensaje" rows="5" placeholder="Cuentanos en que podemos ayudarte..." required></textarea></div>
               <button type="submit" class="btn-enviar" [disabled]="!cf.form.valid"><i class="fas fa-paper-plane"></i> Enviar mensaje</button>
             </form>
           }

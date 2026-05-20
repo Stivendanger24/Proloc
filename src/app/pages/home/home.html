@@ -32,10 +32,29 @@
         <h2>Logistica Nacional e Internacional</h2>
         <p>Somos expertos en la gestion integral del comercio exterior colombiano. Nuestro equipo garantiza el cumplimiento de normativas nacionales e internacionales, asegurando el flujo eficiente de tus mercancias.</p>
         <p>Operamos como Agente Operador Logistico, coordinando todos los eslabones de la cadena de suministro: transporte, aduana, almacenamiento y distribucion.</p>
-        <div class="features-list">
-          <div class="feature"><i class="fas fa-check-circle"></i><span>Gestion de tramites ante entidades del estado</span></div>
-          <div class="feature"><i class="fas fa-check-circle"></i><span>Coordinacion de carga nacional e internacional</span></div>
-          <div class="feature"><i class="fas fa-check-circle"></i><span>Asesoria aduanera especializada</span></div>
+        <div class="accordion-list">
+          @for (item of accordionItems; track $index) {
+            <div class="accordion-item" [class.open]="activeAccordion() === $index">
+              <button class="accordion-header" (click)="toggleAccordion($index)" [attr.aria-expanded]="activeAccordion() === $index">
+                <div class="accordion-header-left">
+                  <span class="accordion-icon-wrap"><i class="fas {{ item.icon }}"></i></span>
+                  <span class="accordion-title">{{ item.title }}</span>
+                </div>
+                <span class="accordion-toggle">
+                  @if (activeAccordion() === $index) {
+                    <i class="fas fa-minus"></i>
+                  } @else {
+                    <i class="fas fa-plus"></i>
+                  }
+                </span>
+              </button>
+              @if (activeAccordion() === $index) {
+                <div class="accordion-body">
+                  <p>{{ item.description }}</p>
+                </div>
+              }
+            </div>
+          }
         </div>
         <a routerLink="/transporte" class="btn-primary">Ver servicios de transporte</a>
       </div>
